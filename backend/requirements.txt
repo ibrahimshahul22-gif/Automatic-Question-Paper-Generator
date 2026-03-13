@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+pdfplumber
+python-docx
+reportlab
+python-dotenv
+pydantic
+python-multipart
+groq
